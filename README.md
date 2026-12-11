@@ -12,6 +12,7 @@ When a project I depend on has a bug or a confusing edge, I try to send a fix up
 <!-- recent_prs starts -->
 | Project | Pull request | Merged |
 |:--|:--|:--|
+| <img src="https://github.com/weave-os.png?size=40" width="20" height="20" align="center" alt="" /> [router](https://github.com/weave-os/router) | [planner: round EV products explicitly so arm64 matches amd64](https://github.com/weave-os/router/pull/2938) | Dec&nbsp;2026 |
 | <img src="https://github.com/maximhq.png?size=40" width="20" height="20" align="center" alt="" /> [bifrost](https://github.com/maximhq/bifrost) | [[docs]: link the PR checklist to the pull request guidelines](https://github.com/maximhq/bifrost/pull/10788) | Dec&nbsp;2026 |
 | <img src="https://github.com/coder.png?size=40" width="20" height="20" align="center" alt="" /> [openai-go](https://github.com/coder/openai-go) | [SSE decoder fix in packages/ssestream/ssestream.go](https://github.com/coder/openai-go/pull/3) | Jul&nbsp;2026 |
 | <img src="https://github.com/irbis-sh.png?size=40" width="20" height="20" align="center" alt="" /> [zen-core](https://github.com/irbis-sh/zen-core) | [feat(csp): patch CSP meta tags and update PatchHeaders signature](https://github.com/irbis-sh/zen-core/pull/15) | Nov&nbsp;2025 |
@@ -19,10 +20,10 @@ When a project I depend on has a bug or a confusing edge, I try to send a fix up
 | <img src="https://github.com/irbis-sh.png?size=40" width="20" height="20" align="center" alt="" /> [zen-desktop](https://github.com/irbis-sh/zen-desktop) | [add export debug data button](https://github.com/irbis-sh/zen-desktop/pull/381) | Jun&nbsp;2025 |
 | <img src="https://github.com/mattermost.png?size=40" width="20" height="20" align="center" alt="" /> [mattermost](https://github.com/mattermost/mattermost) | [S3store/image type](https://github.com/mattermost/mattermost/pull/30451) | Jun&nbsp;2025 |
 | <img src="https://github.com/mattermost.png?size=40" width="20" height="20" align="center" alt="" /> [mattermost](https://github.com/mattermost/mattermost) | [fix errcheck in server/channels/app/platform/session.go](https://github.com/mattermost/mattermost/pull/30595) | May&nbsp;2025 |
-| <img src="https://github.com/mattermost.png?size=40" width="20" height="20" align="center" alt="" /> [mattermost](https://github.com/mattermost/mattermost) | [fix: handle error from InvalidateAllCaches in slack.go](https://github.com/mattermost/mattermost/pull/30606) | Apr&nbsp;2025 |
+
+<sub>Checked 11 Dec 2026 against my <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Akasyap1234+-user%3Akasyap1234&type=pullrequests">merged pull requests</a>.</sub>
 <!-- recent_prs ends -->
 
-<sub>Updated daily from my <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Akasyap1234+-user%3Akasyap1234&type=pullrequests">merged pull requests</a>.</sub>
 
 ### Projects
 

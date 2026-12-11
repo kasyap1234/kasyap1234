@@ -4,7 +4,9 @@ Writes, under assets/:
   header-light.svg, header-dark.svg   terminal header that types itself out
   cards/<repo>-light.svg, -dark.svg   one card per project in PROJECTS
 and rewrites the recent pull requests table in README.md between the
-recent_prs markers.
+recent_prs markers, with the date it last ran. The date changes once a day,
+so the repository gets a commit at least daily and GitHub keeps the schedule
+enabled.
 
 Needs the gh CLI with a token that can read public repositories.
 """
@@ -167,5 +169,11 @@ for theme, colors in THEMES.items():
 
 readme = pathlib.Path("README.md")
 text = readme.read_text()
-block = "<!-- recent_prs starts -->\n" + pr_table() + "\n<!-- recent_prs ends -->"
+search = f"https://github.com/search?q=is%3Apr+is%3Amerged+author%3A{OWNER}+-user%3A{OWNER}&type=pullrequests"
+today = datetime.datetime.now(datetime.timezone.utc).strftime("%-d %b %Y")
+block = (
+    "<!-- recent_prs starts -->\n" + pr_table() + "\n\n"
+    + f'<sub>Checked {today} against my <a href="{search}">merged pull requests</a>.</sub>\n'
+    + "<!-- recent_prs ends -->"
+)
 readme.write_text(re.sub(r"<!-- recent_prs starts -->.*?<!-- recent_prs ends -->", lambda _: block, text, flags=re.S))
