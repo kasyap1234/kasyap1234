@@ -3,7 +3,7 @@
   <img src="assets/header-light.svg" width="100%" alt="kasyap dharanikota, backend engineer (go, python). Building webx, sending fixes upstream, Hyderabad." />
 </picture>
 
-I work mostly in Go and Python on APIs, queues, data pipelines, and the tooling around AI agents. I'm a Software Engineer at [Thoughtgreen](https://github.com/Thoughtgreen); before that I was at Comtek, and I studied AI at Mahindra University.
+I work mostly in Go and Python on APIs, queues, data pipelines, and the tooling around AI agents. I'm a Software Engineer  , and I studied AI at Mahindra University.
 
 When a project I depend on has a bug or a confusing edge, I try to send a fix upstream. If you maintain a Go project and an issue needs a hand, feel free to tag me.
 
